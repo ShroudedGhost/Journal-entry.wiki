@@ -2,6 +2,11 @@ Name: Jhimmy Escobar Date: 9/15/2022
 
 1) What have you learned from watching recent development in game & simulation development?
 
+https://all3dp.com/2/blender-simply-explained/
+
+https://www.blender.org/about/
+
+
 I recently read about Blender, a free computer graphics software tool for animation, 3D modeling, visual effects, and art. Also, the Blender software can be used for texturing and UV Unwrapping. UV Unwrapping represents a flat surface for 3D models to wrap textures; The U and V refer to the horizontal and vertical axes of the 2D space, as X, Y, and Z are already used in the 3D area. I will experiment with Blender since it offers 2D animation, which is helpful for my Lego horror game.
 
 2)What have you learned from unity?
